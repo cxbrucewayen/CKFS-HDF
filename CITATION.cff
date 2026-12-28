@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "CKFS-HDF: Kernel Feature Selection and Rank-Augmented SVMs for Multiclass Tabular Classification"
+message: "If you use this experimental framework, please cite the accompanying manuscript."
+type: software
+license: MIT
+repository-code: "https://github.com/cxbrucewayen/CKFS-HDF"
+keywords:
+  - feature selection
+  - kernel methods
+  - maximum mean discrepancy
+  - support vector machines
+  - empirical-rank augmentation
+  - heterogeneous decision fusion
+  - multiclass tabular classification
+authors:
+  - name: "CKFS-HDF Research Contributors"

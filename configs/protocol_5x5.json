@@ -1,0 +1,35 @@
+{
+  "outer_cv": {
+    "n_repeats": 5,
+    "n_splits": 5,
+    "primary_split_seeds": [355101, 355102, 355103, 355104, 355105],
+    "secondary_resplit_seeds": [366101, 366102, 366103, 366104, 366105],
+    "random_panel_s04_seed_formula": "355140 + 5 * (split_seed - 355101) + (fold - 1)"
+  },
+  "profile_grouping": {
+    "numeric_atol": 1e-10,
+    "min_agreements": {
+      "blood_count": 18,
+      "biochemistry": 20,
+      "coagulation": 7
+    }
+  },
+  "statistical_inference": {
+    "group_bootstrap_draws": 10000,
+    "group_bootstrap_seed": 355131,
+    "group_exchange_draws": 1000000,
+    "group_exchange_seed": 355132,
+    "exchange_tie_tolerance_pp": 1e-10,
+    "alpha": 0.05,
+    "holm_families": {
+      "Original120": 120,
+      "Components72": 72
+    }
+  },
+  "parameter_sweeps": {
+    "budgets_K": [8, 16, 20, 24, 28, 32, 36, 40, 48],
+    "penalty_multipliers_b": [0.25, 0.5, 1.0, 2.0, 4.0],
+    "weight_amplitudes_a": [0.0, 0.1, 0.2, 0.25, 0.3, 0.4, 0.5],
+    "tree_counts_L": [16, 32, 48, 64, 96, 128]
+  }
+}

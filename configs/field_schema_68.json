@@ -1,0 +1,552 @@
+{
+  "n_fields": 68,
+  "label_col": "label",
+  "group_col": "group_id",
+  "n_classes": 3,
+  "fields": [
+    {
+      "field_id": 0,
+      "name": "Sex",
+      "panel": "demographic",
+      "is_categorical": true,
+      "is_excluded_by_default": true,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 1,
+      "name": "Age",
+      "panel": "demographic",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": true
+    },
+    {
+      "field_id": 2,
+      "name": "Leukocyte count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 3,
+      "name": "Lymphocyte fraction",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 4,
+      "name": "Monocyte fraction",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 5,
+      "name": "Neutrophil fraction",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 6,
+      "name": "Eosinophil fraction",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 7,
+      "name": "Basophil fraction",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 8,
+      "name": "Lymphocyte count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 9,
+      "name": "Monocyte count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 10,
+      "name": "Neutrophil count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 11,
+      "name": "Basophil count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 12,
+      "name": "Eosinophil count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 13,
+      "name": "Erythrocyte count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 14,
+      "name": "Haemoglobin",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 15,
+      "name": "Haematocrit",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 16,
+      "name": "MCV",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 17,
+      "name": "MCH",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 18,
+      "name": "MCHC",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 19,
+      "name": "RDW",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 20,
+      "name": "Platelet count",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 21,
+      "name": "MPV",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 22,
+      "name": "PDW",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 23,
+      "name": "Plateletcrit",
+      "panel": "blood_count",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 24,
+      "name": "Total protein",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 25,
+      "name": "Albumin",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 26,
+      "name": "Globulin",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 27,
+      "name": "Albumin/globulin",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 28,
+      "name": "ALT",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 29,
+      "name": "AST",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 30,
+      "name": "AST/ALT",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 31,
+      "name": "GGT",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 32,
+      "name": "ALP",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 33,
+      "name": "Total bilirubin",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 34,
+      "name": "Direct bilirubin",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 35,
+      "name": "Indirect bilirubin",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 36,
+      "name": "Total bile acids",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 37,
+      "name": "Urea",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 38,
+      "name": "Creatinine",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 39,
+      "name": "Uric acid",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 40,
+      "name": "Potassium",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 41,
+      "name": "Sodium",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 42,
+      "name": "Chloride",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 43,
+      "name": "Calcium",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 44,
+      "name": "Magnesium",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 45,
+      "name": "Phosphorus",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 46,
+      "name": "Total cholesterol",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 47,
+      "name": "Triglycerides",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 48,
+      "name": "HDL cholesterol",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 49,
+      "name": "LDL cholesterol",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 50,
+      "name": "Apolipoprotein A1",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 51,
+      "name": "Apolipoprotein B",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 52,
+      "name": "LDH",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 53,
+      "name": "Lipoprotein (a)",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 54,
+      "name": "Homocysteine",
+      "panel": "biochemistry",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 55,
+      "name": "AFP",
+      "panel": "tumor_markers",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 56,
+      "name": "CEA",
+      "panel": "tumor_markers",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 57,
+      "name": "CA 19-9",
+      "panel": "tumor_markers",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 58,
+      "name": "Stool colour",
+      "panel": "stool_tests",
+      "is_categorical": true,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 59,
+      "name": "Stool consistency",
+      "panel": "stool_tests",
+      "is_categorical": true,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 60,
+      "name": "Faecal occult blood",
+      "panel": "stool_tests",
+      "is_categorical": true,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 61,
+      "name": "Prothrombin time",
+      "panel": "coagulation",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 62,
+      "name": "INR",
+      "panel": "coagulation",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 63,
+      "name": "Partial thromboplastin time",
+      "panel": "coagulation",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 64,
+      "name": "PTT ratio",
+      "panel": "coagulation",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 65,
+      "name": "Thrombin time",
+      "panel": "coagulation",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 66,
+      "name": "Fibrinogen",
+      "panel": "coagulation",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    },
+    {
+      "field_id": 67,
+      "name": "D-dimer",
+      "panel": "coagulation",
+      "is_categorical": false,
+      "is_excluded_by_default": false,
+      "is_mandatory_by_default": false
+    }
+  ]
+}

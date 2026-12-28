@@ -1,0 +1,39 @@
+# Byte-compiled / cache / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Strictly block all private or raw clinical datasets and intermediate caches
+data/
+private/
+raw/
+clinical*/
+*patient*
+*cohort*.xlsx
+*cohort*.csv
+*oof*.csv
+*.xlsx
+*.xls
+*.npz
+*.pkl
+*.pickle
+*.mat
+*.parquet
+*.h5
+*.hdf5
+*.feather
+
+# Allow only frozen synthetic smoke expectations under results/summary/
+results/*
+!results/summary/
+results/summary/*
+!results/summary/smoke_expected.csv

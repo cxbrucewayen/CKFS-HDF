@@ -1,0 +1,19 @@
+{
+  "algorithm": "CKFS-HDF",
+  "canonical_spec": "T31-gate-equal-full-entropy-L48-a25-h0",
+  "field_budget_K": 32,
+  "mandatory_age_index": 1,
+  "excluded_sex_index": 0,
+  "rank_weight_amplitude_a": 0.25,
+  "svm_penalty_multiplier_b": 1.0,
+  "svm_penalty_C": 2.0,
+  "svm_solver_tol": 0.001,
+  "svm_margin_factor": 2.0,
+  "forest_n_estimators_L": 48,
+  "forest_min_samples_leaf": 2,
+  "forest_max_features": "sqrt",
+  "forest_bootstrap": false,
+  "forest_seed_unadjusted": 3402,
+  "forest_seed_age_adjusted": 3403,
+  "age_residual_min_sd": 1e-12
+}
