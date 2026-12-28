@@ -13,10 +13,11 @@ dist/
 *.egg-info/
 
 # Strictly block all private or raw clinical datasets and intermediate caches
-data/
-private/
-raw/
-clinical*/
+/data/
+/private/
+/raw/
+/clinical*/
+!ckfs_hdf/data/
 *patient*
 *cohort*.xlsx
 *cohort*.csv
